@@ -1,8 +1,8 @@
 {
   "name": "com.hungnt.thirdparty.odininspector",
   "displayName": "HungNT 3rd-party: Odin Inspector",
-  "version": "3.1.14",
-  "unity": "2022.3",
+  "version": "3.3.1",
+  "unity": "6000.0",
   "description": "Odin Inspector and Serializer (Sirenix) bundled as UPM.",
   "documentationUrl": "https://assetstore.unity.com/packages/tools/utilities/odin-inspector-and-serializer-89041",
   "dependencies": {},
